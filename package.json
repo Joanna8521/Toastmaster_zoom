@@ -1,0 +1,20 @@
+{
+  "name": "toastmaster-zoom-evaluator-bot",
+  "version": "1.0.0",
+  "description": "Toastmasters-style Zoom English speech Evaluator Bot powered by Recall.ai and OpenAI",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check": "node --check index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^4.86.1"
+  }
+}
